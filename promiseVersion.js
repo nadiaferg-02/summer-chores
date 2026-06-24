@@ -81,12 +81,25 @@ function waterGarden(name) {
 // If all the chores are completed successfully, the function should log "PERSON'S NAME finished all their chores!"
 function doSummerChores(name) {
   mowYard(name)
-    .then(weedEat)
-    .then(trimHedges)
-    .then(collectWood)
-    .then(waterGarden)
-    .then(() => {
-        console.log(`${name} finished all chores.`);
+    .then((message) => {
+      console.log(message);
+      return weedEat(name);
+    })
+    .then((message) => {
+      console.log(message);
+      return trimHedges(name);
+    })
+    .then((message) => {
+      console.log(message);
+      return collectWood(name);
+    })
+    .then((message) => {
+      console.log(message);
+      return waterGarden(name);
+    })
+   .then((message) => {
+      console.log(message);
+      console.log(`${name} finished all chores.`);
     })
     .catch((error) => {
         console.log(error);
