@@ -1,5 +1,8 @@
-This project uses JavaScript callback functions to complete a series of chores asynchronously.
+This project uses two different approaches to handle asynchronous operations to complete a series of chores in sequence.
 
-The chores are completed in order using `setTimeout()` to simulate the time required for each task.
+- callbackVersion.js uses callback functions
+- promiseVersion.js uses Promises
 
-Each chore runs after a delay and must finish successfully before the next chore begins. The project uses callback chaining and the use of `Math.random()` for success and failure outcomes.
+The chores are completed in order using `setTimeout()` to simulate the time required for each task.Each chore runs after a delay and must finish successfully before the next chore begins.
+
+The project also uses `Math.random()` to determine whether a chore succeeds or fails, creating different possible outcomes each time the program runs.
